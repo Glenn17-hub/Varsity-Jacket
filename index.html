@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Varsity — Jacket Customizer</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    </head>
+    <body>
+        <div class="app">
+            <header class="topbar">
+                <div class="brand">
+                    FORM<span> / ATHLETIC</span>
+                </div>
+                <div class="step">
+                    CUSTOM STUDIO &nbsp;<b>01 / 01</b>
+                </div>
+            </header>
+            <main>
+                <section class="viewer" id="viewer">
+                    <div class="viewer-top">
+                        <span class="badge">YOUR JACKET · FRONT</span>
+                        <span class="hint">DRAG TO ROTATE &nbsp; ↗</span>
+                    </div>
+                    <div class="view-actions">
+                        <button id="frontBtn" class="active">FRONT</button>
+                        <button id="backBtn">BACK</button>
+                        <button id="spinBtn">↻ &nbsp;360°</button>
+                    </div>
+                </section>
+                <aside class="sidebar">
+                    <div class="eyebrow">Build your own</div>
+                    <h1>
+                        Varsity<br>Jacket
+                    </h1>
+                    <p class="sub">Classic varsity wool, contrast sleeves, and rib-knit trim.</p>
+                    <div class="section">
+                        <div class="section-head">
+                            <label>Main body</label>
+                            <span class="current" id="bodyName">Dust Pink</span>
+                        </div>
+                        <div class="swatches" data-part="body"></div>
+                        <div class="small-note">Preset colors, black through white, or choose any custom shade.</div>
+                    </div>
+                    <div class="section">
+                        <div class="section-head">
+                            <label>Sleeves</label>
+                            <span class="current" id="sleeveName">White</span>
+                        </div>
+                        <div class="swatches" data-part="sleeve"></div>
+                        <div class="small-note">Preset colors, black through white, or choose any custom shade.</div>
+                    </div>
+                    <div class="section">
+                        <div class="section-head">
+                            <label>Lettering</label>
+                            <span class="current" id="textName">Cream</span>
+                        </div>
+                        <div class="swatches" data-part="text"></div>
+                        <div class="small-note">Preset colors, black through white, or choose any custom shade.</div>
+                    </div>
+                    <div class="section">
+                        <div class="section-head">
+                            <label for="nameInput">Name initial</label>
+                            <span class="current">OPPOSITE LOGO</span>
+                        </div>
+                        <div class="text-row">
+                            <input id="nameInput" maxlength="32" value="" placeholder="Enter your name" aria-label="Your name">
+                            <span class="initial-preview" id="initialPreview">A</span>
+                        </div>
+                        <div class="small-note">Your first initial sits opposite the logo on the left chest.</div>
+                    </div>
+                    <div class="section toggle-row">
+                        <label class="field-label" for="autoRotate">Auto rotate</label>
+                        <input id="autoRotate" class="switch" type="checkbox">
+                    </div>
+                    <button class="reset" id="reset">Reset design</button>
+                </aside>
+            </main>
+            <footer class="foot">
+                <span>FORM / ATHLETIC — CUSTOM STUDIO</span>
+                <span>DESIGNED BY YOU · MADE TO MOVE</span>
+            </footer>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
